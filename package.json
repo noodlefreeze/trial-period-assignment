@@ -1,0 +1,51 @@
+{
+  "name": "trial-period-assignment",
+  "type": "module",
+  "version": "0.0.0",
+  "packageManager": "npm@11.6.0",
+  "author": "Loren Li",
+  "scripts": {
+    "clean-dist": "rimraf ./dist",
+    "dev": "webpack serve --config webpack.dev.mjs --env dev --progress --config-node-env development",
+    "lint": "eslint",
+    "lint:fix": "eslint --fix",
+    "build": "npm run clean-dist && webpack --config webpack.prod.mjs --env prod --progress --config-node-env production"
+  },
+  "dependencies": {
+    "antd": "^5.28.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.9.5"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^6.2.0",
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "@babel/preset-react": "^7.28.5",
+    "@babel/preset-typescript": "^7.28.5",
+    "@pmmmwh/react-refresh-webpack-plugin": "^0.6.1",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "autoprefixer": "^10.4.21",
+    "babel-loader": "^10.0.0",
+    "css-loader": "^7.1.2",
+    "css-minimizer-webpack-plugin": "^7.0.2",
+    "eslint": "^9.38.0",
+    "fork-ts-checker-notifier-webpack-plugin": "^9.0.0",
+    "fork-ts-checker-webpack-plugin": "^9.1.0",
+    "html-webpack-plugin": "^5.6.4",
+    "mini-css-extract-plugin": "^2.9.4",
+    "postcss": "^8.5.6",
+    "postcss-loader": "^8.2.0",
+    "react-refresh": "^0.18.0",
+    "rimraf": "^6.1.0",
+    "sass": "^1.93.3",
+    "sass-loader": "^16.0.6",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.102.1",
+    "webpack-bundle-analyzer": "^4.10.2",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.2",
+    "webpack-merge": "^6.0.1"
+  }
+}
